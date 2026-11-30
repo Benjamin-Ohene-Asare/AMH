@@ -182,9 +182,9 @@
   padding: 34px;
   background: linear-gradient(
     180deg,
-    rgba(3, 35, 25, 0.02) 0%,
+    rgba(3, 35, 25, 0.6) 0%,
     rgba(3, 35, 25, 0.15) 40%,
-    rgba(3, 35, 25, 0.9) 100%
+    rgba(3, 35, 25, 0.15) 100%
   );
 }
 

@@ -11,6 +11,7 @@ import Footer from "../../components/footer/Footer";
 import HospitalStats from "../../components/HospitalStats/HospitalHighlights";
 import MissionVision from "../../components/MissionVision/MissionVision";
 import AppointmentSection from "../../components/Booking/AppointmentSection";
+import AwardSection from "../../components/Awards/AwardSection";
 export default function Home() {
   return (
     <main>
@@ -23,6 +24,7 @@ export default function Home() {
       <AppointmentSection/>
        <OurTeam/>
       <EventSection/>
+      <AwardSection/>
     
    
  {/* <AppointmentCTA/> */}

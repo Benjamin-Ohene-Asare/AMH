@@ -1,0 +1,723 @@
+
+/* =========================================
+   AWARDS PAGE
+========================================= */
+
+.amh-awards-page {
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.amh-awards-page-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.amh-awards-hero {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  padding: 80px 6%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 48, 34, 0.96),
+      rgba(5, 48, 34, 0.82)
+    ),
+    url("../../assets/award new.png") center 45% / cover no-repeat;
+}
+
+.amh-awards-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    rgba(7, 59, 43, 0.25),
+    transparent
+  );
+}
+
+.amh-awards-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.amh-awards-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 38px;
+  color: rgba(255, 255, 255, 0.85);
+  font-family: var(--font-primary);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.amh-awards-back-link:hover {
+  color: #f5ad12;
+}
+
+.amh-awards-hero-label {
+  display: block;
+  margin-bottom: 14px;
+  color: #f5ad12;
+  font-family: var(--font-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.amh-awards-hero h1 {
+  max-width: 750px;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+
+.amh-awards-hero h1 span {
+  color: #f5ad12;
+}
+
+.amh-awards-hero-content > div > p {
+  max-width: 650px;
+  color: rgba(255, 255, 255, 0.82);
+  font-family: var(--font-primary);
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.amh-awards-intro {
+  padding: 65px 6%;
+  background: #f5f8f5;
+}
+
+.amh-awards-intro-content {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.amh-awards-intro-icon {
+  flex-shrink: 0;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0d8950;
+  background: #e5f1e8;
+  border-radius: 10px;
+}
+
+.amh-awards-intro-content h2 {
+  color: #073b2b;
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.amh-awards-intro-content p {
+  color: #718077;
+  font-family: var(--font-primary);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* =========================================
+   AWARDS LIST
+========================================= */
+
+.amh-awards-list-section {
+  padding: 95px 6%;
+  background: #ffffff;
+}
+
+.amh-awards-list-heading {
+  margin-bottom: 45px;
+}
+
+.amh-awards-list-heading > div > span {
+  display: block;
+  color: #0d8950;
+  font-family: var(--font-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  margin-bottom: 12px;
+}
+
+.amh-awards-list-heading h2 {
+  color: #073b2b;
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 3.5vw, 38px);
+  font-weight: 700;
+  margin: 0;
+}
+
+.amh-awards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* =========================================
+   AWARD ENTRY
+========================================= */
+
+.amh-awards-entry {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  background: #ffffff;
+  border: 1px solid #e8eee9;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(7, 59, 43, 0.045);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.amh-awards-entry:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 42px rgba(7, 59, 43, 0.09);
+}
+
+.amh-awards-entry-image {
+  min-height: 390px;
+  background: #edf2ed;
+  overflow: hidden;
+}
+
+.amh-awards-entry-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.amh-awards-entry:hover .amh-awards-entry-image img {
+  transform: scale(1.035);
+}
+
+.amh-awards-entry-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 42px;
+}
+
+.amh-awards-entry-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.amh-awards-entry-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0d8950;
+  background: #e8f3eb;
+  border-radius: 9px;
+}
+
+.amh-awards-entry-year {
+  color: #c1cec4;
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.amh-awards-entry-category {
+  color: #0d8950;
+  font-family: var(--font-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.amh-awards-entry-content h3 {
+  color: #073b2b;
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 16px;
+}
+
+.amh-awards-entry-content > p {
+  color: #718077;
+  font-family: var(--font-primary);
+  font-size: 14px;
+  line-height: 1.95;
+  margin: 0;
+}
+
+.amh-awards-entry-footer {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #edf1ed;
+}
+
+.amh-awards-entry-footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #0d8950;
+  font-family: var(--font-primary);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* TEXT-ONLY AWARDS */
+
+.amh-awards-entry.text-only {
+  grid-template-columns: 1fr;
+}
+
+.amh-awards-entry.text-only .amh-awards-entry-content {
+  padding: 35px 42px;
+}
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.amh-awards-closing {
+  padding: 65px 6%;
+  background: #073b2b;
+}
+
+.amh-awards-closing-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.amh-awards-closing-content > div > span {
+  display: block;
+  color: #f5ad12;
+  font-family: var(--font-primary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.amh-awards-closing-content h2 {
+  max-width: 650px;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.amh-awards-contact-button {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 23px;
+  color: #073b2b;
+  background: #f5ad12;
+  border-radius: 5px;
+  font-family: var(--font-primary);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.amh-awards-contact-button:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+  .amh-awards-entry {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .amh-awards-entry-content {
+    padding: 30px;
+  }
+
+  .amh-awards-entry-content h3 {
+    font-size: 23px;
+  }
+
+  .amh-awards-entry-image,
+  .amh-awards-entry-image img {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 650px) {
+  .amh-awards-hero {
+    min-height: 350px;
+    padding: 65px 5%;
+  }
+
+  .amh-awards-back-link {
+    margin-bottom: 30px;
+  }
+
+  .amh-awards-hero h1 {
+    font-size: 38px;
+  }
+
+  .amh-awards-hero-content > div > p {
+    font-size: 13px;
+  }
+
+  .amh-awards-intro {
+    padding: 45px 5%;
+  }
+
+  .amh-awards-intro-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  .amh-awards-intro-content h2 {
+    font-size: 22px;
+  }
+
+  .amh-awards-intro-content p {
+    font-size: 13px;
+  }
+
+  .amh-awards-list-section {
+    padding: 70px 5%;
+  }
+
+  .amh-awards-list-heading {
+    margin-bottom: 30px;
+  }
+
+  .amh-awards-entry,
+  .amh-awards-entry.text-only {
+    grid-template-columns: 1fr;
+  }
+
+  .amh-awards-entry-image,
+  .amh-awards-entry-image img {
+    height: 330px;
+    min-height: 330px;
+  }
+
+  .amh-awards-entry-content,
+  .amh-awards-entry.text-only .amh-awards-entry-content {
+    padding: 27px 23px;
+  }
+
+  .amh-awards-entry-content h3 {
+    font-size: 23px;
+  }
+
+  .amh-awards-entry-content > p {
+    font-size: 13px;
+  }
+
+  .amh-awards-closing {
+    padding: 50px 5%;
+  }
+
+  .amh-awards-closing-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .amh-awards-contact-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .amh-awards-hero h1 {
+    font-size: 33px;
+  }
+
+  .amh-awards-entry-image,
+  .amh-awards-entry-image img {
+    height: 290px;
+    min-height: 290px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .amh-awards-entry,
+  .amh-awards-entry-image img,
+  .amh-awards-back-link,
+  .amh-awards-contact-button {
+    transition: none;
+  }
+}
+
+
+
+/* AWARDS LIST */
+
+.amh-awards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.amh-awards-entry {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 1fr);
+  background: #ffffff;
+  border: 1px solid #e8eeea;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(17, 54, 37, 0.045);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.amh-awards-entry:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(17, 54, 37, 0.09);
+}
+
+/* AWARD VISUAL */
+
+.amh-awards-entry-visual {
+  position: relative;
+  min-height: 300px;
+  overflow: hidden;
+}
+
+.amh-awards-entry-visual.has-award-image {
+  background: #e9efeb;
+}
+
+.amh-awards-entry-visual.has-award-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.amh-awards-entry-visual.has-award-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(
+      circle at 80% 15%,
+      rgba(245, 173, 18, 0.2),
+      transparent 36%
+    ),
+    linear-gradient(135deg, #073b2b, #008a4b);
+}
+
+.amh-awards-placeholder-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.amh-awards-placeholder-icon {
+  width: 108px;
+  height: 108px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f5ad12;
+  border: 1px solid rgba(245, 173, 18, 0.55);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.amh-awards-placeholder-year {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.amh-awards-placeholder-label {
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+}
+
+/* VISUAL BADGE */
+
+.amh-awards-visual-badge {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  color: #ffffff;
+  background: rgba(7, 59, 43, 0.93);
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* ENTRY CONTENT */
+
+.amh-awards-entry-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 32px 36px;
+}
+
+.amh-awards-entry-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.amh-awards-entry-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #008a4b;
+  background: #e9f5ee;
+  border-radius: 12px;
+}
+
+.amh-awards-entry-year {
+  padding: 8px 13px;
+  color: #006b3b;
+  background: #edf6f0;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.amh-awards-entry-category {
+  margin-bottom: 10px;
+  color: #008a4b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.amh-awards-entry-content h3 {
+  margin: 0;
+  color: #173b2d;
+  font-size: clamp(20px, 2vw, 25px);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.amh-awards-entry-content p {
+  margin: 16px 0 0;
+  color: #68766f;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.amh-awards-entry-footer {
+  margin-top: 24px;
+  padding-top: 17px;
+  border-top: 1px solid #edf0ee;
+}
+
+.amh-awards-entry-footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #78847e;
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .amh-awards-entry {
+    grid-template-columns: 290px minmax(0, 1fr);
+  }
+
+  .amh-awards-entry-content {
+    padding: 26px;
+  }
+}
+
+@media (max-width: 650px) {
+  .amh-awards-list {
+    gap: 22px;
+  }
+
+  .amh-awards-entry {
+    grid-template-columns: 1fr;
+  }
+
+  .amh-awards-entry-visual {
+    min-height: 230px;
+  }
+
+  .amh-awards-entry-visual.has-award-image img {
+    height: 230px;
+    min-height: 230px;
+  }
+
+  .amh-awards-entry-content {
+    padding: 23px 21px;
+  }
+
+  .amh-awards-entry-content h3 {
+    font-size: 20px;
+  }
+
+  .amh-awards-entry-content p {
+    font-size: 14px;
+  }
+}

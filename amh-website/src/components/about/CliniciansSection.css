@@ -10,7 +10,9 @@
   margin: 0 auto;
 }
 
-/* HEADING */
+/* =====================================
+   SECTION HEADING
+===================================== */
 
 .amh-clinicians-heading {
   max-width: 720px;
@@ -49,7 +51,9 @@
   line-height: 1.9;
 }
 
-/* GRID */
+/* =====================================
+   CLINICIANS GRID
+===================================== */
 
 .amh-clinicians-grid {
   display: grid;
@@ -57,7 +61,9 @@
   gap: 22px;
 }
 
-/* CARD */
+/* =====================================
+   CLINICIAN CARD
+===================================== */
 
 .amh-clinician-card {
   height: 100%;
@@ -75,7 +81,9 @@
   box-shadow: 0 20px 45px rgba(7, 59, 43, 0.1);
 }
 
-/* PORTRAIT */
+/* =====================================
+   CLINICIAN IMAGE
+===================================== */
 
 .amh-clinician-image {
   position: relative;
@@ -114,7 +122,9 @@
   font-weight: 700;
 }
 
-/* DETAILS */
+/* =====================================
+   CLINICIAN DETAILS
+===================================== */
 
 .amh-clinician-info {
   flex: 1;
@@ -152,7 +162,9 @@
   margin: 0 0 20px;
 }
 
-/* CARD FOOTER */
+/* =====================================
+   CARD FOOTER
+===================================== */
 
 .amh-clinician-card-bottom {
   display: flex;
@@ -165,21 +177,269 @@
   color: #0d8950;
 }
 
-.amh-clinician-card-bottom span {
+.amh-clinician-card-bottom > span {
   font-family: var(--font-primary);
   font-size: 10px;
   font-weight: 600;
 }
 
-.amh-clinician-card-bottom svg {
+.amh-clinician-view-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 0 5px 8px;
+  border: none;
+  background: transparent;
+  color: #0d8950;
+  font-family: var(--font-primary);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.amh-clinician-view-more:hover {
+  color: #073b2b;
+}
+
+.amh-clinician-view-more svg {
   transition: transform 0.3s ease;
 }
 
-.amh-clinician-card:hover .amh-clinician-card-bottom svg {
+.amh-clinician-view-more:hover svg {
   transform: translate(3px, -3px);
 }
 
-/* RESPONSIVE */
+/* =====================================
+   POPUP OVERLAY
+===================================== */
+
+.amh-clinician-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(5, 28, 19, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  animation: amhModalOverlay 0.25s ease;
+}
+
+/* =====================================
+   POPUP CONTAINER
+===================================== */
+
+.amh-clinician-modal {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  width: 100%;
+  max-width: 850px;
+  height: 600px;
+  max-height: 85vh;
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.25);
+  animation: amhModalAppear 0.35s ease;
+}
+
+/* =====================================
+   POPUP IMAGE
+===================================== */
+
+.amh-clinician-modal-image {
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #e7eee8;
+}
+
+.amh-clinician-modal-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* =====================================
+   SCROLLABLE POPUP CONTENT
+===================================== */
+
+.amh-clinician-modal-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+  min-height: 0;
+  padding: 55px 45px 35px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #0d8950 #edf1ed;
+}
+
+/* Chrome, Edge and Safari scrollbar */
+
+.amh-clinician-modal-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.amh-clinician-modal-content::-webkit-scrollbar-track {
+  background: #edf1ed;
+  border-radius: 10px;
+}
+
+.amh-clinician-modal-content::-webkit-scrollbar-thumb {
+  background: #0d8950;
+  border-radius: 10px;
+}
+
+.amh-clinician-modal-content::-webkit-scrollbar-thumb:hover {
+  background: #073b2b;
+}
+
+/* =====================================
+   POPUP ROLE
+===================================== */
+
+.amh-clinician-modal-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #0d8950;
+  font-family: var(--font-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.amh-clinician-modal-content h2 {
+  color: #073b2b;
+  font-family: var(--font-heading);
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.amh-clinician-modal-divider {
+  flex-shrink: 0;
+  width: 55px;
+  height: 4px;
+  margin: 22px 0 25px;
+  background: #f5ad12;
+  border-radius: 5px;
+}
+
+.amh-clinician-modal-content h4 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #073b2b;
+  font-family: var(--font-primary);
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 13px;
+}
+
+.amh-clinician-modal-content h4 svg {
+  color: #0d8950;
+  flex-shrink: 0;
+}
+
+.amh-clinician-modal-content > p {
+  color: #68776e;
+  font-family: var(--font-primary);
+  font-size: 13px;
+  line-height: 2;
+  margin: 0;
+}
+
+/* =====================================
+   POPUP FOOTER
+===================================== */
+
+.amh-clinician-modal-footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #edf1ed;
+  color: #0d8950;
+  font-family: var(--font-primary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =====================================
+   POPUP CLOSE BUTTON
+===================================== */
+
+.amh-clinician-modal-close {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  z-index: 5;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e9efea;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #073b2b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.amh-clinician-modal-close:hover {
+  color: #ffffff;
+  background: #0d8950;
+  border-color: #0d8950;
+  transform: rotate(90deg);
+}
+
+/* =====================================
+   POPUP ANIMATIONS
+===================================== */
+
+@keyframes amhModalOverlay {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes amhModalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
 
 @media (max-width: 1100px) {
   .amh-clinicians-grid {
@@ -191,6 +451,21 @@
     height: 340px;
   }
 }
+
+@media (max-width: 768px) {
+  .amh-clinician-modal {
+    grid-template-columns: 0.8fr 1.2fr;
+    height: 550px;
+  }
+
+  .amh-clinician-modal-content {
+    padding: 50px 28px 28px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
 
 @media (max-width: 650px) {
   .amh-clinicians-section {
@@ -223,7 +498,56 @@
   .amh-clinician-info > p {
     font-size: 12px;
   }
+
+  .amh-clinician-modal-overlay {
+    padding: 12px;
+  }
+
+  .amh-clinician-modal {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 440px;
+    height: 85vh;
+    max-height: 90vh;
+    overflow: hidden;
+  }
+
+  .amh-clinician-modal-image {
+    height: 230px;
+    min-height: 230px;
+    flex-shrink: 0;
+  }
+
+  .amh-clinician-modal-image img {
+    object-position: center 25%;
+  }
+
+  .amh-clinician-modal-content {
+    flex: 1;
+    min-height: 0;
+    padding: 28px 25px 25px;
+    overflow-y: auto;
+  }
+
+  .amh-clinician-modal-content h2 {
+    font-size: 27px;
+  }
+
+  .amh-clinician-modal-content > p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .amh-clinician-modal-close {
+    top: 12px;
+    right: 12px;
+  }
 }
+
+/* =====================================
+   SMALL MOBILE DEVICES
+===================================== */
 
 @media (max-width: 420px) {
   .amh-clinicians-heading h2 {
@@ -233,12 +557,40 @@
   .amh-clinician-image {
     height: 340px;
   }
+
+  .amh-clinician-modal {
+    height: 88vh;
+  }
+
+  .amh-clinician-modal-image {
+    height: 200px;
+    min-height: 200px;
+  }
+
+  .amh-clinician-modal-content {
+    padding: 25px 20px 22px;
+  }
+
+  .amh-clinician-modal-content h2 {
+    font-size: 24px;
+  }
 }
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
 
 @media (prefers-reduced-motion: reduce) {
   .amh-clinician-card,
   .amh-clinician-image img,
-  .amh-clinician-card-bottom svg {
+  .amh-clinician-card-bottom svg,
+  .amh-clinician-view-more,
+  .amh-clinician-modal-close {
     transition: none;
+  }
+
+  .amh-clinician-modal-overlay,
+  .amh-clinician-modal {
+    animation: none;
   }
 }

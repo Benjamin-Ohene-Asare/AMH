@@ -28,6 +28,7 @@ import AdminDashboard from "./pages/admin/Dashboard/AdminDashboard";
 import AdminAppointments from "./pages/admin/Dashboard/AdminAppointments";
 import AdminContactMessages from "./pages/admin/Dashboard/AdminContactMessages";
 import AdminEvents from "./pages/admin/Events/AdminEvents";
+import  Awards  from "./pages/Awards/Awards";
 
 function AppContent() {
   const location = useLocation();
@@ -69,6 +70,7 @@ function AppContent() {
         <Route path="/departments/non-clinical" element={<NonClinical />} />
 
         <Route path="/appointment" element={<Appointment />} />
+        <Route path="/awards" element={<Awards />} />
 
 
         {/* COMMUNITY AUTHENTICATION */}

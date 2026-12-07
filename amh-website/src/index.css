@@ -48,9 +48,9 @@
 
   --font-xs: 12px;
   --font-sm: 14px;
-  --font-base: 16px;
-  --font-lg: 17px;
-  --font-xl: 19px;
+  --font-base: 17px;
+  --font-lg: 18px;
+  --font-xl: 20px;
   --font-2xl: 22px;
   --font-3xl: 28px;
   --font-4xl: 34px;
@@ -196,10 +196,16 @@ h6 {
   line-height: 1.5;
 }
 
+/* GLOBAL PARAGRAPHS */
 p {
   color: var(--amh-text);
-  font-size: 16px;
-  line-height: 1.8;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+/* GLOBAL SPAN TEXT */
+span {
+  font-size: inherit;
 }
 
 a {
@@ -268,9 +274,9 @@ select {
 }
 
 .amh-section-heading p {
-  font-size: 15px;
+  font-size: 16px;
   color: var(--amh-text-muted);
-  line-height: 1.8;
+  line-height: 1.85;
 }
 
 .amh-heading-accent {
@@ -303,7 +309,7 @@ select {
   border-radius: var(--radius-md);
 
   font-family: var(--font-primary);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: var(--font-semibold);
 
   cursor: pointer;
@@ -386,7 +392,7 @@ select {
   background: var(--amh-white);
   color: var(--amh-text);
 
-  font-size: 14px;
+  font-size: 15px;
 
   outline: none;
   transition: border-color var(--transition-fast);
@@ -445,6 +451,11 @@ select:focus-visible {
   }
 
   p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .amh-section-heading p {
     font-size: 15.5px;
   }
 }
@@ -473,7 +484,8 @@ select:focus-visible {
   }
 
   .amh-section-heading p {
-    font-size: 14px;
+    font-size: 15px;
+    line-height: 1.8;
   }
 
   h1 {
@@ -501,8 +513,8 @@ select:focus-visible {
   }
 
   p {
-    font-size: 15px;
-    line-height: 1.75;
+    font-size: 15.5px;
+    line-height: 1.8;
   }
 
   .amh-btn {
@@ -552,8 +564,8 @@ select:focus-visible {
   }
 
   p {
-    font-size: 14px;
-    line-height: 1.75;
+    font-size: 15px;
+    line-height: 1.8;
   }
 
   .amh-section-heading {
@@ -565,7 +577,7 @@ select:focus-visible {
   }
 
   .amh-section-heading p {
-    font-size: 14px;
+    font-size: 15px;
   }
 }
 
@@ -588,7 +600,12 @@ select:focus-visible {
   }
 
   p {
-    font-size: 14px;
+    font-size: 14.5px;
+    line-height: 1.8;
+  }
+
+  .amh-section-heading p {
+    font-size: 14.5px;
   }
 }
 

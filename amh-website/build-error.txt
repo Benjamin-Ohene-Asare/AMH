@@ -1,0 +1,89 @@
+
+> amh-website@0.0.0 build
+> vite build
+
+[36mvite v8.3.8 [32mbuilding client environment for production...[36m[39m
+transforming...
+
+/images/hospital-building.jpg referenced in /images/hospital-building.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/images/community-bg.jpg referenced in /images/community-bg.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 2741 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                            2.10 kB │ gzip:   0.77 kB
+dist/assets/dr1-BE38VbPH.avif                                              5.75 kB
+dist/assets/dr3-Dygn2tgx.avif                                              8.55 kB
+dist/assets/about-C9uai8Q6.avif                                           10.49 kB
+dist/assets/dr2-C411zI6L.avif                                             11.62 kB
+dist/assets/IMG_9958_edited-DFqy7FqU.avif                                 13.21 kB
+dist/assets/123-ghg6M2NB.avif                                             14.83 kB
+dist/assets/IMG_9871-B7CxhbVE.avif                                        16.65 kB
+dist/assets/IMG_2767-BFP39qU4.avif                                        17.43 kB
+dist/assets/d6-LMKg3F9i.avif                                              18.16 kB
+dist/assets/IMG_9669-CORJVeib.avif                                        19.54 kB
+dist/assets/IMG_2937-CqLnR3_E.avif                                        20.71 kB
+dist/assets/IMG_4027-aAue5XTP.avif                                        22.76 kB
+dist/assets/IMG_2820-BN-M2MUC.avif                                        24.11 kB
+dist/assets/m5-CboVFsy1.avif                                              24.15 kB
+dist/assets/IMG_8802_JPG-nL4IFDHS.avif                                    24.17 kB
+dist/assets/m3-QuVjNf7M.avif                                              25.13 kB
+dist/assets/jemima-CV5XlVRb.avif                                          25.53 kB
+dist/assets/d2-BTy1RhcK.avif                                              26.48 kB
+dist/assets/IMG-20230728-WA0027-Dzx9qOTx.avif                             27.26 kB
+dist/assets/IMG_2692-C36d5gT9.avif                                        27.76 kB
+dist/assets/IMG_9362_edited-C86BXQkt.avif                                 28.11 kB
+dist/assets/IMG_9751-BJEyQneK.avif                                        30.38 kB
+dist/assets/seth-fIwcRaEm.avif                                            31.04 kB
+dist/assets/IMG_9975-DKCmm4xr.avif                                        31.30 kB
+dist/assets/ChatGPT Image Jul 24_ 2026_ 07_10_38 PM (1)-DFkPywQ4.avif     31.56 kB
+dist/assets/d1-B4SLBiyg.avif                                              32.85 kB
+dist/assets/IMG_7711-D4F8ibGw.avif                                        33.16 kB
+dist/assets/d3-CWIvCCyH.avif                                              33.88 kB
+dist/assets/d5-CBeqHojK.jpg                                               34.44 kB
+dist/assets/IMG_9730-c5lH3a5N.avif                                        36.76 kB
+dist/assets/journey-B-w_8MP5.avif                                         37.26 kB
+dist/assets/IMG_2820 (1)-zaf14CyC.avif                                    37.26 kB
+dist/assets/IMG_2952 _edited-DHInE_5z.avif                                37.30 kB
+dist/assets/IMG_2718-Cu_cq-KI.avif                                        37.77 kB
+dist/assets/d4-D_u-nWjJ.avif                                              39.80 kB
+dist/assets/86d677e0-b8c9-4d6a-a980-af6bfd93ccba-T6TnmmrY.avif            40.89 kB
+dist/assets/IMG_9640-BVoI89ZM.avif                                        41.58 kB
+dist/assets/ChatGPT Image Feb 20_ 2026_ 04_50_22 PM-CTNw8eNe.avif         41.70 kB
+dist/assets/m4-CppvaLyq.avif                                              42.15 kB
+dist/assets/IMG-20230728-WA0027 (1)-D5f6-UEp.avif                         44.25 kB
+dist/assets/IMG_9746_edited-BzJNnNB-.avif                                 44.81 kB
+dist/assets/IMG_2692 (2)-DulJyklt.avif                                    49.68 kB
+dist/assets/s4-BiNH6oOG.avif                                              50.70 kB
+dist/assets/s5-y85B6P3b.avif                                              53.22 kB
+dist/assets/IMG_9369-C_GTSG0l.avif                                        53.64 kB
+dist/assets/s7-CEqvCuev.avif                                              55.31 kB
+dist/assets/IMG_9208 (1)-iDTZG4_0.avif                                    57.96 kB
+dist/assets/s3-Wpus_box.avif                                              58.21 kB
+dist/assets/ChatGPT Image Feb 20_ 2026_ 04_50_22 PM (1)-CvgqdsE3.avif     65.53 kB
+dist/assets/s6-B1VS0jHX.avif                                              66.01 kB
+dist/assets/IMG_9730 (1)-BOjpTPsZ.avif                                    67.52 kB
+dist/assets/s2-7_zXObHz.avif                                              68.42 kB
+dist/assets/IMG_2664-DCIGsrD3.avif                                        69.50 kB
+dist/assets/s1-QU16lSS7.avif                                              76.83 kB
+dist/assets/IMG_2839-4GGRplw4.avif                                        81.89 kB
+dist/assets/hero1-CgebOq1W.avif                                          289.18 kB
+dist/assets/RECORDS-CkgNZl2n.jpg                                       1,034.33 kB
+dist/assets/ultrasound-aC2SZr7m.webp                                   1,093.18 kB
+dist/assets/lab-u1JUJoWZ.webp                                          1,291.25 kB
+dist/assets/pharm-BVl66sfI.webp                                        1,539.86 kB
+dist/assets/pharm2-Bxj3Pe1-.webp                                       1,572.49 kB
+dist/assets/BC-BTdEJEZ5.png                                            1,865.74 kB
+dist/assets/cbook-BD5yuoz1.png                                         2,140.68 kB
+dist/assets/medical stores-CHoRBQD1.png                                2,284.22 kB
+dist/assets/award new-B4ZBNT3D.png                                     2,635.98 kB
+dist/assets/book-BbPGva69.jpg                                          7,315.69 kB
+dist/assets/index-CFOeGn0P.css                                           255.88 kB │ gzip:  41.18 kB
+dist/assets/index-DiX_SZUr.js                                            695.61 kB │ gzip: 202.57 kB
+
+[33m[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 2.00s[39m

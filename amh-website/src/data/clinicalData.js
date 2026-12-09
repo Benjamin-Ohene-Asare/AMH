@@ -1,42 +1,42 @@
 
-import femaleSurgical from "../assets/IMG_9669.avif";
-import outpatient from "../assets/IMG_4027.avif";
-import maternity from "../assets/IMG_2937.avif";
+import femaleSurgical from "../assets/ma.png";
+import outpatient from "../assets/opd.png";
+import maternity from "../assets/m.png";
 import ultrasound from "../assets/Ultrasound.webp";
-import emergency from "../assets/IMG_9730.avif";
+import emergency from "../assets/em.png";
 import maleSurgical from "../assets/IMG_9751.avif";
-import rch from "../assets/IMG_9975.avif";
-import theatre from "../assets/IMG_9362_edited.avif";
-import ent from "../assets/123.avif";
+import rch from "../assets/h.png";
+import theatre from "../assets/th.png";
+import ent from "../assets/ent.png";
 import recovery from "../assets/IMG_2692.avif";
 import laboratory from "../assets/lab.webp";
 import anc from "../assets/IMG-20230728-WA0027.avif";
 import neonatal from "../assets/86d677e0-b8c9-4d6a-a980-af6bfd93ccba.avif";
-import eye from "../assets/IMG_9958_edited.avif";
+import eye from "../assets/eye.png";
 import pharmacy from "../assets/pharm2.webp";
 import xray from "../assets/ChatGPT Image Feb 20, 2026, 04_50_22 PM.avif";
-import anaesthesia from "../assets/IMG_2767.avif";
-import dental from "../assets/IMG_2820.avif";
+import anaesthesia from "../assets/at.png";
+import dental from "../assets/t.png";
 
 // Separate images used inside the department detail popups
-import femaleSurgicalDetail from "../assets/IMG_9640.avif";
+import femaleSurgicalDetail from "../assets/fm.png";
 import maleSurgicalDetail from "../assets/IMG_9746_edited.avif";
 import laboratoryDetail from "../assets/IMG_9208 (1).avif";
-import outpatientDetail from "../assets/IMG_7711.avif";
-import rchDetail from "../assets/IMG_2664.avif";
+import outpatientDetail from "../assets/opdd.png";
+import rchDetail from "../assets/h.png";
 import ancDetail from "../assets/IMG-20230728-WA0027 (1).avif";
 
-import maternityDetail from "../assets/IMG_2952 _edited.avif";
-import emergencyDetail from "../assets/IMG_9730 (1).avif";
-import theatreDetail from "../assets/IMG_9369.avif";
+import maternityDetail from "../assets/cbook.png";
+import emergencyDetail from "../assets/ic.png";
+import theatreDetail from "../assets/th.png";
 import entDetail from "../assets/IMG_8802_JPG.avif";
 import recoveryDetail from "../assets/IMG_2692 (2).avif";
 import neonatalDetail from "../assets/IMG_2839.avif";
-import eyeDetail from "../assets/ChatGPT Image Jul 24, 2026, 07_10_38 PM (1).avif";
+import eyeDetail from "../assets/eye.png";
 import pharmacyDetail from "../assets/pharm.webp";
 import xrayDetail from "../assets/ChatGPT Image Feb 20, 2026, 04_50_22 PM (1).avif";
 import anaesthesiaDetail from "../assets/IMG_2718.avif";
-import dentalDetail from "../assets/IMG_2820 (1).avif";
+import dentalDetail from "../assets/t.png";
 
 const clinicalDepartments = [
   {

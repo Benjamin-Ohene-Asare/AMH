@@ -14,7 +14,7 @@
 
 .clinical-hero {
   position: relative;
-  min-height: 420px;
+  height: 720px;
   display: flex;
   align-items: center;
   background-position: center;

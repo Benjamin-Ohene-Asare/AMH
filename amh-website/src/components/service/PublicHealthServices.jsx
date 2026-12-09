@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 
 import ScrollReveal from "../ScrollReveal";
-import publicHealthImage from "../../assets/s6.avif";
+import publicHealthImage from "../../assets/h.png";
 import "./PublicHealthServices.css";
 
 const publicHealthAreas = [

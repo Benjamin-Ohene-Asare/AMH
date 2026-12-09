@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 import ScrollReveal from "../../components/ScrollReveal";
 import "./Departments.css";
 
-import clinicalImage from "../../assets/IMG_2767.avif";
+import clinicalImage from "../../assets/clii.png";
 import nonClinicalImage from "../../assets/IMG_9871.avif";
 
 const departments = [

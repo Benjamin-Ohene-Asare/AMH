@@ -11,7 +11,7 @@ import {
   ShieldPlus,
 } from "lucide-react";
 
-import s1 from "../../assets/s1.avif";
+import s1 from "../../assets/book.jpg";
 import ScrollReveal from "../ScrollReveal";
 import "./SpecialistServices.css";
 

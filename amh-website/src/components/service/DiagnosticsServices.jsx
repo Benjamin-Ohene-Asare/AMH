@@ -11,7 +11,7 @@ import {
   Check,
 } from "lucide-react";
 
-import s3 from "../../assets/s3.avif";
+import s3 from "../../assets/x.png";
 import ScrollReveal from "../ScrollReveal";
 import "./DiagnosticsServices.css";
 

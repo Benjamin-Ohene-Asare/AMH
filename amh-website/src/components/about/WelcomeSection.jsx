@@ -3,7 +3,7 @@ import React from "react";
 import { ArrowUpRight, BedDouble, ShieldCheck, HeartPulse } from "lucide-react";
 import ScrollReveal from "../../components/ScrollReveal";
 import "./WelcomeSection.css";
-
+import welcomeImage from "../../assets/d1.avif";
 const highlights = [
   {
     icon: <BedDouble size={23} />,
@@ -31,9 +31,10 @@ const WelcomeSection = () => {
         <ScrollReveal direction="left" duration={0.9}>
           <div className="amh-welcome-visual">
             <div className="amh-welcome-image">
-              <img
-                src="/images/hospital-building.jpg"
+             <img
+                src={welcomeImage}
                 alt="Ahmadiyya Muslim Hospital, Daboase"
+                className="amh-about-image"
                 loading="lazy"
               />
             </div>

@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 
 import ScrollReveal from "../../../components/ScrollReveal";
 import clinicalData from "../../../data/clinicalData";
-import clinicalHeroImage from "../../../assets/BC.png";
+import clinicalHeroImage from "../../../assets/cli.png";
 import "./Clinical.css";
 
 const Clinical = () => {

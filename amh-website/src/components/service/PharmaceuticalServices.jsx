@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 import ScrollReveal from "../ScrollReveal";
-import pharmacyImage from "../../assets/s4.avif";
+import pharmacyImage from "../../assets/pharm.webp";
 import "./PharmaceuticalServices.css";
 
 const pharmacyFeatures = [

@@ -11,10 +11,10 @@ import {
   Baby,
 } from "lucide-react";
 
-import s1 from "../../assets/s1.avif";
+import s1 from "../../assets/book.jpg";
 import s2 from "../../assets/s2.avif";
 import s3 from "../../assets/s3.avif";
-import s4 from "../../assets/s4.avif";
+import s4 from "../../assets/pharm.webp";
 import s5 from "../../assets/s5.avif";
 import s6 from "../../assets/s6.avif";
 import s7 from "../../assets/s7.avif";

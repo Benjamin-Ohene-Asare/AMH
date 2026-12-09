@@ -3,7 +3,7 @@ import React from "react";
 import { ArrowUpRight, MapPin, Globe2, HeartPulse } from "lucide-react";
 import ScrollReveal from "../../components/ScrollReveal";
 import "./JourneySection.css";
-import JourneyImage from "../../assets/journey.avif";
+import JourneyImage from "../../assets/cli.png";
 
 const JourneySection = () => {
   return (

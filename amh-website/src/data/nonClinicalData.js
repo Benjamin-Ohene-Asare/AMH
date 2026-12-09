@@ -2,7 +2,7 @@
 import medicalStores from "../assets/medical stores.png";
 import medicalRecords from "../assets/RECORDS.jpg";
 import administration from "../assets/m3.avif";
-import environmentTeam from "../assets/m4.avif";
+import environmentTeam from "../assets/clean.jpg";
 import accounts from "../assets/m5.avif";
 
 const nonClinicalData = [

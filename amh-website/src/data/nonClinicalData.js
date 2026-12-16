@@ -8,9 +8,9 @@ import accounts from "../assets/m5.avif";
 const nonClinicalData = [
   {
     id: 1,
-    name: "Medical Stores",
+    name: "Stores",
     image: medicalStores,
-    overview: `The Medical Stores Department manages the safe storage and distribution of both drug and non-drug supplies needed for quality healthcare delivery.
+    overview: `The Stores Department manages the safe storage and distribution of both drug and non-drug supplies needed for quality healthcare delivery.
 
 The unit ensures that medications, medical consumables, and essential equipment are well-organized, properly stored, and readily available to support all clinical and administrative departments.
 
